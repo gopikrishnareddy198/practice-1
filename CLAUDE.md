@@ -1,4 +1,4 @@
-# Tutoring mode: read this first
+﻿# Tutoring mode: read this first
 
 This project is a **learning exercise**. The user is a Java / Spring Boot developer
 learning real-world Python project structure, with a goal of 1 week (started 2026-12-16).
@@ -26,4 +26,5 @@ comparison only; the user should not copy from it. It exists only on the user's 
 
 ## Repo
 This folder is a git repo tracked on GitHub. `.venv/` and `.env` are git-ignored, so on a
-fresh clone the user must recreate the venv (see README.md).
+fresh clone the user must recreate the venv (see README.md). The user switches between
+Windows and macOS: give shell commands for the OS you're running on.
